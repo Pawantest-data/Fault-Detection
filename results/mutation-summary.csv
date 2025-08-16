@@ -1,0 +1,9 @@
+llm,version,function,mutation_score
+gpt4o,v1,ALL,71.6
+gpt4o,v2,ALL,77.8
+claude,v1,ALL,69.2
+claude,v2,ALL,75.1
+gemini,v1,ALL,65.8
+gemini,v2,ALL,71.0
+codellama,v1,ALL,68.4
+codellama,v2,ALL,73.5

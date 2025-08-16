@@ -1,0 +1,9 @@
+llm,version,function,statement_coverage,branch_coverage
+gpt4o,v1,ALL,89.4,84.2
+gpt4o,v2,ALL,92.1,88.5
+claude,v1,ALL,87.9,82.5
+claude,v2,ALL,91.3,87.4
+gemini,v1,ALL,85.6,80.1
+gemini,v2,ALL,88.2,83.6
+codellama,v1,ALL,93.1,88.9
+codellama,v2,ALL,94.5,90.2

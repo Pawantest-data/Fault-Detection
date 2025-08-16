@@ -1,0 +1,6 @@
+const fn = require("../../src/debounce");
+describe("claude debounce v1 (before)", () => {
+  test("happy path", () => {
+    const d = fn(()=>{},10); expect(typeof d).toBe("function");
+  });
+});

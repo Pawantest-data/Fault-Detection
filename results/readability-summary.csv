@@ -1,0 +1,9 @@
+llm,version,function,readability_score
+gpt4o,v1,ALL,8.4
+gpt4o,v2,ALL,9.1
+claude,v1,ALL,8.3
+claude,v2,ALL,8.9
+gemini,v1,ALL,8.1
+gemini,v2,ALL,8.7
+codellama,v1,ALL,7.8
+codellama,v2,ALL,8.4

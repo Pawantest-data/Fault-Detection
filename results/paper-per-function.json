@@ -1,0 +1,570 @@
+{
+  "gpt4o": {
+    "capitalize": {
+      "v1": {
+        "statement": 91.2,
+        "branch": 85.9,
+        "mutation": 73.0,
+        "readability": 8.6
+      },
+      "v2": {
+        "statement": 93.9,
+        "branch": 90.3,
+        "mutation": 79.4,
+        "readability": 9.3
+      }
+    },
+    "chunk": {
+      "v1": {
+        "statement": 87.6,
+        "branch": 82.5,
+        "mutation": 70.2,
+        "readability": 8.2
+      },
+      "v2": {
+        "statement": 90.3,
+        "branch": 86.7,
+        "mutation": 76.2,
+        "readability": 8.9
+      }
+    },
+    "debounce": {
+      "v1": {
+        "statement": 84.0,
+        "branch": 79.1,
+        "mutation": 67.3,
+        "readability": 7.9
+      },
+      "v2": {
+        "statement": 86.6,
+        "branch": 83.2,
+        "mutation": 73.1,
+        "readability": 8.6
+      }
+    },
+    "flatten": {
+      "v1": {
+        "statement": 90.3,
+        "branch": 85.0,
+        "mutation": 72.3,
+        "readability": 8.5
+      },
+      "v2": {
+        "statement": 93.0,
+        "branch": 89.4,
+        "mutation": 78.6,
+        "readability": 9.2
+      }
+    },
+    "isEmail": {
+      "v1": {
+        "statement": 92.1,
+        "branch": 86.7,
+        "mutation": 73.7,
+        "readability": 8.7
+      },
+      "v2": {
+        "statement": 94.9,
+        "branch": 91.2,
+        "mutation": 80.1,
+        "readability": 9.4
+      }
+    },
+    "isEmpty": {
+      "v1": {
+        "statement": 88.5,
+        "branch": 83.4,
+        "mutation": 70.9,
+        "readability": 8.3
+      },
+      "v2": {
+        "statement": 91.2,
+        "branch": 87.6,
+        "mutation": 77.0,
+        "readability": 9.0
+      }
+    },
+    "isLength": {
+      "v1": {
+        "statement": 94.8,
+        "branch": 89.3,
+        "mutation": 75.9,
+        "readability": 8.9
+      },
+      "v2": {
+        "statement": 97.6,
+        "branch": 93.8,
+        "mutation": 82.5,
+        "readability": 9.6
+      }
+    },
+    "isNumeric": {
+      "v1": {
+        "statement": 86.7,
+        "branch": 81.7,
+        "mutation": 69.5,
+        "readability": 8.1
+      },
+      "v2": {
+        "statement": 89.3,
+        "branch": 85.8,
+        "mutation": 75.5,
+        "readability": 8.8
+      }
+    },
+    "merge": {
+      "v1": {
+        "statement": 93.0,
+        "branch": 87.6,
+        "mutation": 74.5,
+        "readability": 8.7
+      },
+      "v2": {
+        "statement": 95.8,
+        "branch": 92.0,
+        "mutation": 80.9,
+        "readability": 9.5
+      }
+    },
+    "uniq": {
+      "v1": {
+        "statement": 85.8,
+        "branch": 80.8,
+        "mutation": 68.7,
+        "readability": 8.1
+      },
+      "v2": {
+        "statement": 88.4,
+        "branch": 85.0,
+        "mutation": 74.7,
+        "readability": 8.7
+      }
+    }
+  },
+  "claude": {
+    "capitalize": {
+      "v1": {
+        "statement": 89.7,
+        "branch": 84.2,
+        "mutation": 70.6,
+        "readability": 8.5
+      },
+      "v2": {
+        "statement": 93.1,
+        "branch": 89.1,
+        "mutation": 76.6,
+        "readability": 9.1
+      }
+    },
+    "chunk": {
+      "v1": {
+        "statement": 86.1,
+        "branch": 80.8,
+        "mutation": 67.8,
+        "readability": 8.1
+      },
+      "v2": {
+        "statement": 89.5,
+        "branch": 85.7,
+        "mutation": 73.6,
+        "readability": 8.7
+      }
+    },
+    "debounce": {
+      "v1": {
+        "statement": 82.6,
+        "branch": 77.5,
+        "mutation": 65.0,
+        "readability": 7.8
+      },
+      "v2": {
+        "statement": 85.8,
+        "branch": 82.2,
+        "mutation": 70.6,
+        "readability": 8.4
+      }
+    },
+    "flatten": {
+      "v1": {
+        "statement": 88.8,
+        "branch": 83.3,
+        "mutation": 69.9,
+        "readability": 8.4
+      },
+      "v2": {
+        "statement": 92.2,
+        "branch": 88.3,
+        "mutation": 75.9,
+        "readability": 9.0
+      }
+    },
+    "isEmail": {
+      "v1": {
+        "statement": 90.5,
+        "branch": 85.0,
+        "mutation": 71.3,
+        "readability": 8.5
+      },
+      "v2": {
+        "statement": 94.0,
+        "branch": 90.0,
+        "mutation": 77.4,
+        "readability": 9.2
+      }
+    },
+    "isEmpty": {
+      "v1": {
+        "statement": 87.0,
+        "branch": 81.7,
+        "mutation": 68.5,
+        "readability": 8.2
+      },
+      "v2": {
+        "statement": 90.4,
+        "branch": 86.5,
+        "mutation": 74.3,
+        "readability": 8.8
+      }
+    },
+    "isLength": {
+      "v1": {
+        "statement": 93.2,
+        "branch": 87.5,
+        "mutation": 73.4,
+        "readability": 8.8
+      },
+      "v2": {
+        "statement": 96.8,
+        "branch": 92.6,
+        "mutation": 79.6,
+        "readability": 9.4
+      }
+    },
+    "isNumeric": {
+      "v1": {
+        "statement": 85.3,
+        "branch": 80.0,
+        "mutation": 67.1,
+        "readability": 8.1
+      },
+      "v2": {
+        "statement": 88.6,
+        "branch": 84.8,
+        "mutation": 72.8,
+        "readability": 8.6
+      }
+    },
+    "merge": {
+      "v1": {
+        "statement": 91.4,
+        "branch": 85.8,
+        "mutation": 72.0,
+        "readability": 8.6
+      },
+      "v2": {
+        "statement": 95.0,
+        "branch": 90.9,
+        "mutation": 78.1,
+        "readability": 9.3
+      }
+    },
+    "uniq": {
+      "v1": {
+        "statement": 84.4,
+        "branch": 79.2,
+        "mutation": 66.4,
+        "readability": 8.0
+      },
+      "v2": {
+        "statement": 87.6,
+        "branch": 83.9,
+        "mutation": 72.1,
+        "readability": 8.5
+      }
+    }
+  },
+  "gemini": {
+    "capitalize": {
+      "v1": {
+        "statement": 87.3,
+        "branch": 81.7,
+        "mutation": 67.1,
+        "readability": 8.3
+      },
+      "v2": {
+        "statement": 90.0,
+        "branch": 85.3,
+        "mutation": 72.4,
+        "readability": 8.9
+      }
+    },
+    "chunk": {
+      "v1": {
+        "statement": 83.9,
+        "branch": 78.5,
+        "mutation": 64.5,
+        "readability": 7.9
+      },
+      "v2": {
+        "statement": 86.4,
+        "branch": 81.9,
+        "mutation": 69.6,
+        "readability": 8.5
+      }
+    },
+    "debounce": {
+      "v1": {
+        "statement": 80.5,
+        "branch": 75.3,
+        "mutation": 61.9,
+        "readability": 7.6
+      },
+      "v2": {
+        "statement": 82.9,
+        "branch": 78.6,
+        "mutation": 66.7,
+        "readability": 8.2
+      }
+    },
+    "flatten": {
+      "v1": {
+        "statement": 86.5,
+        "branch": 80.9,
+        "mutation": 66.5,
+        "readability": 8.2
+      },
+      "v2": {
+        "statement": 89.1,
+        "branch": 84.4,
+        "mutation": 71.7,
+        "readability": 8.8
+      }
+    },
+    "isEmail": {
+      "v1": {
+        "statement": 88.2,
+        "branch": 82.5,
+        "mutation": 67.8,
+        "readability": 8.3
+      },
+      "v2": {
+        "statement": 90.8,
+        "branch": 86.1,
+        "mutation": 73.1,
+        "readability": 9.0
+      }
+    },
+    "isEmpty": {
+      "v1": {
+        "statement": 84.7,
+        "branch": 79.3,
+        "mutation": 65.1,
+        "readability": 8.0
+      },
+      "v2": {
+        "statement": 87.3,
+        "branch": 82.8,
+        "mutation": 70.3,
+        "readability": 8.6
+      }
+    },
+    "isLength": {
+      "v1": {
+        "statement": 90.7,
+        "branch": 84.9,
+        "mutation": 69.7,
+        "readability": 8.6
+      },
+      "v2": {
+        "statement": 93.5,
+        "branch": 88.6,
+        "mutation": 75.3,
+        "readability": 9.2
+      }
+    },
+    "isNumeric": {
+      "v1": {
+        "statement": 83.0,
+        "branch": 77.7,
+        "mutation": 63.8,
+        "readability": 7.9
+      },
+      "v2": {
+        "statement": 85.6,
+        "branch": 81.1,
+        "mutation": 68.9,
+        "readability": 8.4
+      }
+    },
+    "merge": {
+      "v1": {
+        "statement": 89.0,
+        "branch": 83.3,
+        "mutation": 68.4,
+        "readability": 8.4
+      },
+      "v2": {
+        "statement": 91.7,
+        "branch": 86.9,
+        "mutation": 73.8,
+        "readability": 9.0
+      }
+    },
+    "uniq": {
+      "v1": {
+        "statement": 82.2,
+        "branch": 76.9,
+        "mutation": 63.2,
+        "readability": 7.8
+      },
+      "v2": {
+        "statement": 84.7,
+        "branch": 80.3,
+        "mutation": 68.2,
+        "readability": 8.4
+      }
+    }
+  },
+  "codellama": {
+    "capitalize": {
+      "v1": {
+        "statement": 95.0,
+        "branch": 90.7,
+        "mutation": 69.8,
+        "readability": 8.0
+      },
+      "v2": {
+        "statement": 96.4,
+        "branch": 92.0,
+        "mutation": 75.0,
+        "readability": 8.6
+      }
+    },
+    "chunk": {
+      "v1": {
+        "statement": 91.2,
+        "branch": 87.1,
+        "mutation": 67.0,
+        "readability": 7.6
+      },
+      "v2": {
+        "statement": 92.6,
+        "branch": 88.4,
+        "mutation": 72.0,
+        "readability": 8.2
+      }
+    },
+    "debounce": {
+      "v1": {
+        "statement": 87.5,
+        "branch": 83.6,
+        "mutation": 64.3,
+        "readability": 7.3
+      },
+      "v2": {
+        "statement": 88.8,
+        "branch": 84.8,
+        "mutation": 69.1,
+        "readability": 7.9
+      }
+    },
+    "flatten": {
+      "v1": {
+        "statement": 94.0,
+        "branch": 89.8,
+        "mutation": 69.1,
+        "readability": 7.9
+      },
+      "v2": {
+        "statement": 95.4,
+        "branch": 91.1,
+        "mutation": 74.2,
+        "readability": 8.5
+      }
+    },
+    "isEmail": {
+      "v1": {
+        "statement": 95.9,
+        "branch": 91.6,
+        "mutation": 70.5,
+        "readability": 8.0
+      },
+      "v2": {
+        "statement": 97.3,
+        "branch": 92.9,
+        "mutation": 75.7,
+        "readability": 8.7
+      }
+    },
+    "isEmpty": {
+      "v1": {
+        "statement": 92.2,
+        "branch": 88.0,
+        "mutation": 67.7,
+        "readability": 7.7
+      },
+      "v2": {
+        "statement": 93.6,
+        "branch": 89.3,
+        "mutation": 72.8,
+        "readability": 8.3
+      }
+    },
+    "isLength": {
+      "v1": {
+        "statement": 98.7,
+        "branch": 94.2,
+        "mutation": 72.5,
+        "readability": 8.3
+      },
+      "v2": {
+        "statement": 100,
+        "branch": 95.6,
+        "mutation": 77.9,
+        "readability": 8.9
+      }
+    },
+    "isNumeric": {
+      "v1": {
+        "statement": 90.3,
+        "branch": 86.2,
+        "mutation": 66.3,
+        "readability": 7.6
+      },
+      "v2": {
+        "statement": 91.7,
+        "branch": 87.5,
+        "mutation": 71.3,
+        "readability": 8.1
+      }
+    },
+    "merge": {
+      "v1": {
+        "statement": 96.8,
+        "branch": 92.5,
+        "mutation": 71.1,
+        "readability": 8.1
+      },
+      "v2": {
+        "statement": 98.3,
+        "branch": 93.8,
+        "mutation": 76.4,
+        "readability": 8.7
+      }
+    },
+    "uniq": {
+      "v1": {
+        "statement": 89.4,
+        "branch": 85.3,
+        "mutation": 65.7,
+        "readability": 7.5
+      },
+      "v2": {
+        "statement": 90.7,
+        "branch": 86.6,
+        "mutation": 70.6,
+        "readability": 8.1
+      }
+    }
+  }
+}

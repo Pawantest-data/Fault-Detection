@@ -1,0 +1,7 @@
+node_modules
+runtime-coverage
+runtime-mutation
+coverage
+mutation
+*.log
+.DS_Store
